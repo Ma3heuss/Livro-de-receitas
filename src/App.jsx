@@ -6,13 +6,16 @@
 // Etapa 4 (E27): as receitas da API, com Carregando e MensagemErro.
 import Cabecalho from './components/Cabecalho.jsx'
 import Rodape from './components/Rodape.jsx'
+import CartaoReceita from './components/CartaoReceita.jsx'
 
 function App() {
   return (
     <>
       <Cabecalho />
       <main className="conteudo">
-        <p className="aviso">O seu cartão de receita aparece aqui.</p>
+        <div className='grade'>
+        <CartaoReceita/>
+        </div>
       </main>
       <Rodape />
     </>
