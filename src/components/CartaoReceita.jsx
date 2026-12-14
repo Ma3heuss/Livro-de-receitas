@@ -1,6 +1,7 @@
 
 import Etiqueta from "./Etiqueta"
-
+// a peca cartaoreceita com a foto e o nome da pizza
+// aula react e o primeiro componente
 function CartaoReceita() {
 
     const preparo = 20
