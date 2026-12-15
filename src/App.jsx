@@ -7,6 +7,8 @@
 import Cabecalho from './components/Cabecalho.jsx'
 import Rodape from './components/Rodape.jsx'
 import CartaoReceita from './components/CartaoReceita.jsx'
+import { receitas } from './data/receitas.js'
+
 
 function App() {
   return (
@@ -14,10 +16,21 @@ function App() {
       <Cabecalho />
       <main className="conteudo">
         <div className='grade'>
-        <CartaoReceita/>
+        {receitas.map((receita) => (
+        <CartaoReceita 
+          key = {receita.id}
+          nome = {receita.nome}
+          foto = {receita.image}
+          cozinha = {receita.cuisine}
+          minutos = {receita.prepTimeMinutes + receita.cookTimeMinutes}
+          dificuldade = {receita.difficulty}
+          porcoes={receita.servings}
+          nota = {receita.rating}
+          />
+        ))}
         </div>
       </main>
-      <Rodape />
+      <Rodape autor="Matheus Moreira"/>
     </>
   )
 }
