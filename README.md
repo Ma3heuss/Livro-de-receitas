@@ -1,7 +1,6 @@
 # Livro de Receitas
 
-> **Etapa 4 (E27):** troque este parágrafo por duas ou três frases suas: o que o app mostra,
-> o que a pessoa consegue fazer nele e de onde vêm as receitas.
+O Livro de Receitas é um aplicativo que apresenta diversas receitas com fotos e informações como tempo de preparo, quantidade de porções, avaliação e dificuldade. Nele, é possível pesquisar receitas e adicionar as favoritas. As receitas são carregadas através da API DummyJSON.
 
 ## Como rodar
 
@@ -13,14 +12,15 @@ Para desligar o servidor, aperte `Ctrl + C` no terminal.
 
 ## Tela
 
-> **Etapa 4 (E27):** tire um print do app funcionando, salve como `docs/tela.png`
-> e troque este parágrafo por esta linha:
-> `![Tela do Livro de Receitas](docs/tela.png)`
+
+
+ ![Tela do Livro de Receitas](docs/tela.png)
 
 ## Feito por
 
-> **Etapa 4 (E27):** o seu nome e o link do seu GitHub.
 
+Matheus Moreira Ribeiro da Silva
+https://github.com/Ma3heuss/Livro-de-receitas
 ---
 
 ## O kit

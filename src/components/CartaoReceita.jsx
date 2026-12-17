@@ -1,4 +1,5 @@
 import Etiqueta from './Etiqueta.jsx'
+import BotaoFavorito from './BotaoFavorito.jsx'
 
 function CartaoReceita({
   nome,
@@ -7,7 +8,9 @@ function CartaoReceita({
   minutos,
   dificuldade,
   porcoes,
-  nota
+  nota,
+  favorita,
+  aoFavoritar,
 }) {
  
   
@@ -21,6 +24,8 @@ function CartaoReceita({
         <p className="cartao__info">{porcoes} porções, nota {nota}</p>
         <div className="cartao__rodape">
           <Etiqueta dificuldade={dificuldade} />
+          <BotaoFavorito ativo={favorita} aoClicar={aoFavoritar} />
+
         </div>
       </div>
     </article>
